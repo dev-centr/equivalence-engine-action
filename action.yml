@@ -58,14 +58,14 @@ runs:
         compiler: ldc-latest
 
     - name: Checkout Engine
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       with:
         repository: ${{ inputs.engine-repo }}
         ref: ${{ inputs.engine-version }}
         path: equivalence-engine-tool
 
     - name: Checkout Ruleset
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       with:
         repository: ${{ inputs.rules-repo }}
         ref: ${{ inputs.rules-version }}
