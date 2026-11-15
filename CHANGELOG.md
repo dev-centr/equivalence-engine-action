@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-15
+
+The README contents list now sits under the header inside the expander.
+
 ## [2.1.1] - 2026-04-10
 
 ### Changed
