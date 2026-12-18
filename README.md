@@ -6,8 +6,9 @@
 [![Issues][issues-shield]][issues-url]
 
 <div align="center">
-  <h1>Equivalence Engine Action</h1>
-  <p>Modular GitHub Action to automate codebase adaptation using the Evolution Engine and custom rulesets.</p>
+  <h1>Equivalence Engine Action (Deprecated — Merged)</h1>
+  <p><strong>Deprecated:</strong> Merged into <a href="https://github.com/dev-centr/equivalence-engine"><code>dev-centr/equivalence-engine</code></a>. Use <code>uses: dev-centr/equivalence-engine@v1</code>.</p>
+  <p>Modular GitHub Action to automate codebase adaptation using the Equivalence Engine and custom rulesets.</p>
   <p>
     <a href="https://github.com/dev-centr/equivalence-engine-action/issues">Report Bug</a>
     ·

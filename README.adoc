@@ -13,9 +13,10 @@ ifdef::env-github[]
 <a href="https://github.com/dev-centr/equivalence-engine-action/stargazers"><img src="https://img.shields.io/github/stars/dev-centr/equivalence-engine-action.svg?style=for-the-badge" alt="Stars"></a>
 <a href="https://github.com/dev-centr/equivalence-engine-action/issues"><img src="https://img.shields.io/github/issues/dev-centr/equivalence-engine-action.svg?style=for-the-badge" alt="Issues"></a>
 <br />
-<h3 align="center">Equivalence Engine Action</h3>
+<h3 align="center">Equivalence Engine Action (Deprecated — Merged)</h3>
 <p align="center">
-Modular GitHub Action to automate codebase adaptation using the Evolution Engine and custom rulesets.<br /><br />
+<strong>Deprecated:</strong> Merged into <a href="https://github.com/dev-centr/equivalence-engine"><code>dev-centr/equivalence-engine</code></a> (use <code>uses: dev-centr/equivalence-engine@v1</code>).<br /><br />
+Modular GitHub Action to automate codebase adaptation using the Equivalence Engine and custom rulesets.<br /><br />
 <a href="https://github.com/dev-centr/equivalence-engine-action/issues">Report Bug</a>
 &middot;
 <a href="https://github.com/dev-centr/equivalence-engine-action/issues">Request Feature</a>
@@ -30,9 +31,14 @@ image:https://img.shields.io/github/forks/dev-centr/equivalence-engine-action.sv
 image:https://img.shields.io/github/stars/dev-centr/equivalence-engine-action.svg?style=for-the-badge[Stars,link=https://github.com/dev-centr/equivalence-engine-action/stargazers]
 image:https://img.shields.io/github/issues/dev-centr/equivalence-engine-action.svg?style=for-the-badge[Issues,link=https://github.com/dev-centr/equivalence-engine-action/issues]
 
-= Equivalence Engine Action
+= Equivalence Engine Action (Deprecated — Merged)
 
-Modular GitHub Action to automate codebase adaptation using the Evolution Engine and custom rulesets.
+[IMPORTANT]
+====
+This repository is **deprecated and archived**. The GitHub Action has been merged into the root of link:https://github.com/dev-centr/equivalence-engine[`dev-centr/equivalence-engine`]. Use `uses: dev-centr/equivalence-engine@v1` in your workflows.
+====
+
+Modular GitHub Action to automate codebase adaptation using the Equivalence Engine and custom rulesets.
 
 link:https://github.com/dev-centr/equivalence-engine-action/issues[Report Bug] ·
 link:https://github.com/dev-centr/equivalence-engine-action/issues[Request Feature]
